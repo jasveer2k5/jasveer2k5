@@ -1,4 +1,10 @@
-## Hi there 👋
+## 👋 Hi, I'm Jasveer!
+
+🎓 3rd-Year B.Tech AIML Student | Aspiring AI/ML Engineer
+
+💻 Passionate about Python, Machine Learning, python & DSA.
+
+🚀 Building projects, solving problems, and continuously learning to turn ideas into real-world solutions.
 
 <!--
 **jasveer2k5/jasveer2k5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
