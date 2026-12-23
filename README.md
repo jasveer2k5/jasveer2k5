@@ -30,13 +30,13 @@ Email Me 👉 ✉️ **jasveer2k5@gmail.com** For Collaboration/Projects or Anyt
 ## 🏆 GitHub Trophies
 ![GitHub Trophies](https://github-trophies.vercel.app/?username=jasveer2k5&theme=radical&rank=SSS,SS,S,AAA,AA,A,B,C&column=6)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### 💻 Most Used Languages
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jasveer2k5&layout=compact&theme=radical&langs_count=8&custom_title=Most%20Used%20Languages)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=jasveer2k5&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### ✍️ Random Dev Quote
+![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=jasveer2k5&icon=0&color=0)](https://visitcount.itsvg.in)
+### 👀 Profile Views
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Profile Views](https://komarev.com/ghpvc/?username=jasveer2k5&label=PROFILE+VIEWS&color=ff1493&style=flat-square)
